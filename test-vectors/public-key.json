@@ -1,0 +1,24 @@
+{
+  "$comment": "Demo keypair used only to sign the test vectors in this folder. The private key is committed for reproducibility — DO NOT reuse in production.",
+  "issuer": {
+    "did": "did:key:z6MkoGW3bBDnXC5JEFEJbvCxa1igyXQ21GxkXqRBNgaUiK5g",
+    "publicKey": {
+      "raw_base64": "gvefjkKVCOcY+QTzDz9Dwn1Biv+UWX9tYmwthR6V8o8=",
+      "raw_hex": "82f79f8e429508e718f904f30f3f43c27d418aff94597f6d626c2d851e95f28f"
+    },
+    "_demo_only_privateKey": {
+      "seedString": "colber-agent-reputation-rfc-v0.1-test-vectors-2026",
+      "derivation": "SHA-256(seed_utf8) -> Ed25519 raw 32-byte seed",
+      "raw_base64": "RtyZ7q9QcdnGFmYIG+VCg9F+EE6DcVpdTr0W3JJf4eE=",
+      "raw_hex": "46dc99eeaf5071d9c61666081be54283d17e104e83715a5d4ebd16dc925fe1e1"
+    }
+  },
+  "peer": {
+    "$comment": "Used as `fromDid` in the feedback test vector.",
+    "did": "did:key:z6MkmYjXsbFm6G4kULQrhgVyKo9qFYVVgYFaZdm8H9EKDkTk",
+    "publicKey": {
+      "raw_base64": "aWjK+gwZgyrL1Ztk0o8xk5DN7qW45+QscK6gxwyyMjs=",
+      "raw_hex": "6968cafa0c19832acbd59b64d28f319390cdeea5b8e7e42c70aea0c70cb2323b"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "$comment": "v0.1 SignedScore — same agent one hour later, 26 successful transactions completed (500 + 26 * 10 = 760, see §7 Scoring Algorithm).",
+  "payload": {
+    "did": "did:key:z6MkmYjXsbFm6G4kULQrhgVyKo9qFYVVgYFaZdm8H9EKDkTk",
+    "score": 760,
+    "scoreVersion": "v1.0",
+    "computedAt": "2026-05-23T11:00:00.000Z"
+  },
+  "canonical_utf8_hex": "7b22636f6d70757465644174223a22323032362d30352d32335431313a30303a30302e3030305a222c22646964223a226469643a6b65793a7a364d6b6d596a587362466d3647346b554c5172686756794b6f397146595656675946615a646d384839454b446b546b222c2273636f7265223a3736302c2273636f726556657273696f6e223a2276312e30227d",
+  "attestation_base64": "cpgjFLtUsByfQ4jBFkoSDF72aU+sPcSY8G8NW58RW8eVRsbSvGwPuRJErHYqDPjxFtMNV8V/QZPclvv9Y2YPAw=="
+}

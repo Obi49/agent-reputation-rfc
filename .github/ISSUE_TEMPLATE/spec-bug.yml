@@ -1,0 +1,26 @@
+name: Spec bug or ambiguity
+description: Report an inconsistency, ambiguity, or factual error in the RFC text.
+labels: ["spec-bug"]
+body:
+  - type: input
+    id: section
+    attributes:
+      label: RFC section affected
+      description: Section number and title (e.g. "§7 Scoring Algorithm").
+      placeholder: §7 Scoring Algorithm
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's wrong?
+      description: Quote the offending sentence(s) and explain what is inconsistent, ambiguous, or factually incorrect.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed wording (optional)
+      description: If you have a concrete fix, paste it here.
+    validations:
+      required: false

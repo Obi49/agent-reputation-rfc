@@ -1,0 +1,11 @@
+{
+  "$comment": "v0.1 SignedScore — fresh agent, no transactions yet. Score = base (500/1000). Signed by the issuer keypair from public-key.json.",
+  "payload": {
+    "did": "did:key:z6MkmYjXsbFm6G4kULQrhgVyKo9qFYVVgYFaZdm8H9EKDkTk",
+    "score": 500,
+    "scoreVersion": "v1.0",
+    "computedAt": "2026-05-23T10:00:00.000Z"
+  },
+  "canonical_utf8_hex": "7b22636f6d70757465644174223a22323032362d30352d32335431303a30303a30302e3030305a222c22646964223a226469643a6b65793a7a364d6b6d596a587362466d3647346b554c5172686756794b6f397146595656675946615a646d384839454b446b546b222c2273636f7265223a3530302c2273636f726556657273696f6e223a2276312e30227d",
+  "attestation_base64": "wjcXRHRMe6dtnYvLnTc2hSL43B27SUqAiuOj8E1pNhlNGH1Ogr2Czcop3dZukuLiqgX/AG1bEmXzWBpqCx3eAA=="
+}

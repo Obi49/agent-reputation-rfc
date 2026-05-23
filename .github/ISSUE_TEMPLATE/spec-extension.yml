@@ -1,0 +1,35 @@
+name: Spec extension proposal
+description: Propose an additive change for a future version of the RFC.
+labels: ["spec-extension"]
+body:
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Motivation
+      description: What problem does the current RFC not solve that your proposal would? Concrete use case preferred over hypothetical.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: Sketch the addition. New field? New endpoint? New algorithm? Wire-format impact?
+    validations:
+      required: true
+  - type: textarea
+    id: compatibility
+    attributes:
+      label: Backwards-compatibility impact
+      description: Would v0.1 implementations still validate v0.2 envelopes? Any required deprecation path?
+    validations:
+      required: true
+  - type: dropdown
+    id: target
+    attributes:
+      label: Target version
+      options:
+        - v0.2 (next minor)
+        - v1.0 (frozen baseline)
+        - "Unsure"
+    validations:
+      required: true

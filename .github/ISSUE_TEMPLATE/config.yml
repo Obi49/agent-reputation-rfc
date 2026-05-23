@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Reference implementation (Colber platform)
+    url: https://github.com/Obi49/Colber/issues
+    about: For bugs in the Colber implementation rather than the RFC itself.
